@@ -1,0 +1,260 @@
+/* ===== PREMIUM ADMIN DASHBOARD ===== */
+
+.admin-layout {
+  display: flex;
+  min-height: 850px;
+  background: #f5f7fc;
+  border-radius: 18px;
+  overflow: hidden;
+  margin: 20px 0;
+  color: #172033;
+}
+
+.admin-sidebar {
+  width: 250px;
+  flex-shrink: 0;
+  background: #111827;
+  color: white;
+  padding: 28px 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-brand {
+  font-size: 25px;
+  font-weight: 800;
+  margin-bottom: 45px;
+  padding-left: 12px;
+}
+
+.sidebar-brand span {
+  color: #818cf8;
+  font-size: 30px;
+}
+
+.sidebar-label {
+  color: #8490a5;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  padding-left: 12px;
+  margin-bottom: 15px;
+}
+
+.sidebar-link {
+  padding: 14px 13px;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  color: #cbd5e1;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.sidebar-link span {
+  margin-right: 12px;
+}
+
+.sidebar-link:hover,
+.sidebar-link.active {
+  background: #4338ca;
+  color: white;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+  padding-top: 30px;
+}
+
+.admin-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: #1f2937;
+  border-radius: 12px;
+}
+
+.admin-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #6366f1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.admin-profile strong,
+.admin-profile small {
+  display: block;
+}
+
+.admin-profile strong {
+  font-size: 12px;
+}
+
+.admin-profile small {
+  color: #9ca3af;
+  font-size: 11px;
+}
+
+.admin-main {
+  flex: 1;
+  min-width: 0;
+  padding: 35px;
+}
+
+.admin-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 28px;
+}
+
+.admin-topbar h2 {
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.admin-topbar p {
+  color: #64748b;
+}
+
+.admin-welcome {
+  background: linear-gradient(120deg, #312e81, #6366f1);
+  border-radius: 18px;
+  padding: 30px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.admin-welcome span {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #c7d2fe;
+}
+
+.admin-welcome h3 {
+  font-size: 25px;
+  font-weight: 800;
+  margin-top: 12px;
+}
+
+.admin-welcome p {
+  color: #e0e7ff;
+  margin-bottom: 0;
+}
+
+.welcome-icon {
+  font-size: 65px;
+}
+
+.section-heading {
+  font-weight: 800;
+  margin-bottom: 20px;
+  color: #172554;
+}
+
+.admin-layout .card {
+  border-radius: 18px !important;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.admin-layout .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px rgba(30, 41, 59, 0.10) !important;
+}
+
+.admin-layout .progress {
+  background: #e8edf5;
+  border-radius: 20px;
+}
+
+.admin-layout .progress-bar {
+  border-radius: 20px;
+}
+
+.admin-layout .btn-primary {
+  background: #4f46e5;
+  border-color: #4f46e5;
+  border-radius: 10px;
+  padding: 10px 18px;
+  font-weight: 600;
+}
+
+.admin-layout .btn-primary:hover {
+  background: #3730a3;
+}
+
+@media (max-width: 900px) {
+  .admin-sidebar {
+    width: 190px;
+  }
+
+  .admin-main {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .admin-layout {
+    flex-direction: column;
+  }
+
+  .admin-sidebar {
+    width: 100%;
+  }
+
+  .sidebar-bottom {
+    margin-top: 15px;
+  }
+
+  .admin-main {
+    padding: 15px;
+  }
+
+  .admin-welcome {
+    padding: 20px;
+  }
+
+  .welcome-icon {
+    font-size: 40px;
+  }
+
+  .admin-main h1,
+.admin-main h2,
+.admin-main h3,
+.admin-main h4,
+.admin-main h5,
+.admin-main h6 {
+    color: #172033 !important;
+    opacity: 1 !important;
+}
+
+.admin-main p,
+.admin-main span,
+.admin-main strong {
+    opacity: 1;
+}
+
+.admin-main .text-secondary,
+.admin-main .text-muted {
+    color: #596579 !important;
+}
+
+.admin-main .card {
+    color: #172033;
+}
+
+.admin-main .card h2 {
+    color: #172033 !important;
+    font-weight: 700;
+}
+}
